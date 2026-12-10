@@ -194,6 +194,13 @@ nav .links a:hover{color:var(--ink)}
 .dash h3{font-size:22px;font-weight:600;margin:0}
 .dash p{color:var(--soft);margin:0;flex:1}
 .dash .links2{margin-top:6px}
+.mods{margin-top:28px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,.8fr);gap:18px}
+.mg h3{font-size:15px;font-weight:600;color:var(--sky);margin:0 0 10px}
+.mg ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.mg li{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.mg li b{display:block;font-weight:600;font-size:16px}
+.mg li span{color:var(--soft);font-size:14px;line-height:1.45;display:block;margin-top:2px}
+@media(max-width:860px){.mods{grid-template-columns:1fr}}
 .dir{margin:28px 0 0;padding:18px 22px;border-left:3px solid var(--pink);background:var(--bg2);border-radius:0 12px 12px 0;color:var(--soft);max-width:900px}
 .dir b{color:var(--ink);font-weight:600}
 @media(max-width:860px){#aviation .av{grid-template-columns:1fr}}
@@ -225,6 +232,20 @@ nav .links a:hover{color:var(--ink)}
         <div class="links2"><a class="btn p" href="https://public.tableau.com/app/profile/doreen.wathimu/viz/AviationProject_17558631001470/AviationAnalysis">Open dashboard</a><a class="btn" href="https://github.com/Love-Reen/Aviation_Risk_Assessment_Analysis">Code</a></div>
       </div>
     </article>
+  </div>
+  <div class="mods">
+    <div class="mg"><h3>This semester</h3><ul>
+      <li><b>Strategic Aviation Market Analysis</b><span>Airline and airport markets, traffic forecasting and competitive strategy.</span></li>
+      <li><b>International Live Project Management</b><span>A real consultancy brief for an overseas aviation operator.</span></li>
+      <li><b>Innovative Enterprise</b><span>Innovation and entrepreneurship for new business strategies.</span></li>
+    </ul></div>
+    <div class="mg"><h3>Next semester</h3><ul>
+      <li><b>Strategic Financial Analysis</b><span>Interpreting budgets, investments and financial data to support decisions.</span></li>
+      <li><b>Leading Across Cultures</b><span>How culture shapes management and international business.</span></li>
+    </ul></div>
+    <div class="mg"><h3>Final stage</h3><ul>
+      <li><b>Applied Masters Project</b><span>An independent research project built on data analysis.</span></li>
+    </ul></div>
   </div>
   <p class="dir"><b>Where I'm heading:</b> applying machine learning to aviation problems, such as forecasting passenger demand, analysing passenger feedback with NLP, and building operational dashboards for airlines and airports.</p>
 </div></section>
